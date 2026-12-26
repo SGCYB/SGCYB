@@ -19,12 +19,8 @@ I'm always looking for another system to understand, tool to learn, or rabbit ho
 * Exploring opportunities in digital forensics, incident response, security operations, and cybersecurity
 * Finding ways to leverage artificial intelligence to automate security workflows
 
+## Contact
 
-## How I Like to Learn
+I'm always open to connecting with other researchers, collaborating on projects, and discussing career opportunities.
 
-I'm particularly drawn to projects where I can investigate something unfamiliar and work backward to understand how it operates. That might mean examining forensic artifacts, working with security tooling, analyzing network behavior, writing a utility, or interfacing directly with hardware. During my projects, I try to document not only what worked, but also my methodology, assumptions, unsuccessful attempts, and what I learned along the way.
-
-
-## Areas I'm Interested In
-
-**Digital Forensics** • **Incident Response** • **Security Operations** • **Network Security** • **Hardware & Embedded Security** • **Malware Analysis** • **IT**
+**Email:** [steven.goodman@tutamail.com](mailto:steven.goodman@tutamail.com)
